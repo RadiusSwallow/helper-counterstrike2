@@ -1,0 +1,15 @@
+{
+  "build": "rvwk-8b313f",
+  "stack": [
+    "lua",
+    "bash",
+    "java",
+    "go"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 748
+}
